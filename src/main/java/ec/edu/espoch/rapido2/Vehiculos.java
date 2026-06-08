@@ -15,7 +15,7 @@ public abstract class Vehiculos {
  public double calcularDistancia (double velocidad , double tiempo){
     return velocidad * tiempo;
 }
-
+  
  public double calcularDistancia (double velocidad , double tiempo , double eficiencia ){
     return velocidad * tiempo * eficiencia;
 }

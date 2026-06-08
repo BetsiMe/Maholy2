@@ -12,20 +12,22 @@ public class Rapido2 {
 
     public static void main(String[] args) {
         
+         DaoVehiculos dao = new VehiculosDAO();
+         
        Vehiculos carro = new Carro();
         Vehiculos moto = new Moto();
         Vehiculos avion = new Avion();
 
-        carro.transportar();
         
+        dao.mostrarVehiculo(carro);
         System.out.println(carro.calcularDistancia( 60 ) + "km/h");
         
-        moto.transportar();
-        
+       
+        dao.mostrarVehiculo(moto);
         System.out.println(moto.calcularDistancia( 90, 4 ) + "km/h");
         
-        avion.transportar();
         
+        dao.mostrarVehiculo(avion);
         System.out.println(avion.calcularDistancia(200, 2, 0.5) + "km/h");
     }
 }
